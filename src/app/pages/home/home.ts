@@ -6,4 +6,19 @@ import { Component } from '@angular/core';
   styleUrl: './home.css',
   templateUrl: './home.html',
 })
-export class Home {}
+export class Home {
+  welcomeMessage = 'Welcome to Dalil Academy';
+
+  titleLineOne = 'Learn Today,';
+  titleLineTwo = 'Lead Tomorrow.';
+
+  description =
+    'Discover your potential through quality courses, expert instructors, and a learning experience designed for your success.';
+
+  cardTitle = 'Your Learning Journey';
+
+  cardDescription =
+    'Build skills, explore new opportunities, and achieve your goals.';
+
+  cardFooter = 'Start learning with confidence';
+}
