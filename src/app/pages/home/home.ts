@@ -1,7 +1,8 @@
 import { Component } from '@angular/core';
+import { FormsModule } from '@angular/forms';
 
 @Component({
-  imports: [],
+  imports: [FormsModule],
   selector: 'app-home',
   styleUrl: './home.css',
   templateUrl: './home.html',
@@ -21,4 +22,16 @@ export class Home {
     'Build skills, explore new opportunities, and achieve your goals.';
 
   cardFooter = 'Start learning with confidence';
+
+  showMessage() {
+  this.welcomeMessage = 'You clicked the button!';
+  
+  }
+
+  visitorName = '';
+  
+  clearName() {
+  this.visitorName = '';
+  }
+
 }

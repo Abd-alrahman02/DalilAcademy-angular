@@ -7,9 +7,13 @@
         <span class="hero-badge">
           {{welcomeMessage}}
         </span>
+        <button class="event-demo-btn" (click)="showMessage()" >
+          Try Event Binding
+          <i class="bi bi-arrow-right"></i>
+        </button>
 
         <h1 class="hero-title">
-          {{titleLineOne}},
+          {{titleLineOne}}
           <span>{{titleLineTwo}}</span>
         </h1>
 
@@ -26,6 +30,31 @@
           <a href="#" class="btn btn-outline-custom">
             Learn More
           </a>
+        </div>
+
+        <div class="personalize-box">
+          <label for="visitorName">Try Two-Way Binding</label>
+
+          <input
+            id="visitorName"
+            type="text"
+            class="personalize-input"
+            [(ngModel)]="visitorName"
+            placeholder="Enter your name"
+          />
+
+          <p>
+            Welcome, {{ visitorName || 'student' }}!
+          </p>
+
+          <button
+            type="button"
+            class="clear-name-btn"
+            (click)="clearName()"
+          >
+            <i class="bi bi-x-circle"></i>
+            Clear
+          </button>
         </div>
       </div>
 
