@@ -1,7 +1,7 @@
 
 <section class="home-hero">
   <div class="container">
-    <div class="row align-items-center min-vh-75">
+    <div class="row align-items-center ">
 
       <div class="col-lg-7">
         <span class="hero-badge">
@@ -32,30 +32,63 @@
           </a>
         </div>
 
+        
         <div class="personalize-box">
-          <label for="visitorName">Try Two-Way Binding</label>
+          <div class="personalize-header">
+            <h3>Try Angular Features</h3>
+            <p>Practice two-way binding and custom directives.</p>
+          </div>
 
-          <input
-            id="visitorName"
-            type="text"
-            class="personalize-input"
-            [(ngModel)]="visitorName"
-            placeholder="Enter your name"
-          />
+          <div class="personalize-field">
+            <label for="visitorName">Full Name</label>
+            <input
+              id="visitorName"
+              type="text"
+              class="personalize-input"
+              [(ngModel)]="visitorName"
+              appEnglishOnly
+              placeholder="Enter your full name"
+            />
+          </div>
 
-          <p>
-            Welcome, {{ visitorName || 'student' }}!
-          </p>
+          <div class="personalize-field">
+            <label for="visitorEmail">Email</label>
+            <input
+              id="visitorEmail"
+              type="text"
+              class="personalize-input"
+              appEnglishOnly
+              placeholder="Enter your email"
+            />
+          </div>
+
+          <div class="personalize-field">
+            <label for="visitorUsername">Username</label>
+            <input
+              id="visitorUsername"
+              type="text"
+              class="personalize-input"
+              appEnglishOnly
+              placeholder="Enter your username"
+            />
+          </div>
+
+          <div class="personalize-result">
+            <p>
+              Welcome, {{ visitorName || 'student' }}!
+            </p>
+          </div>
 
           <button
             type="button"
-            class="clear-name-btn"
+            class="clear-button"
             (click)="clearName()"
           >
             <i class="bi bi-x-circle"></i>
             Clear
           </button>
         </div>
+
       </div>
 
       <div class="col-lg-5 mt-5 mt-lg-0">

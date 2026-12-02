@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
 import { FormsModule } from '@angular/forms';
+import { EnglishOnly } from '../../directives/english-only';
 
 @Component({
-  imports: [FormsModule],
+  imports: [FormsModule, EnglishOnly],
   selector: 'app-home',
   styleUrl: './home.css',
   templateUrl: './home.html',
@@ -29,7 +30,7 @@ export class Home {
   }
 
   visitorName = '';
-  
+
   clearName() {
   this.visitorName = '';
   }

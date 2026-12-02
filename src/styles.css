@@ -16,3 +16,26 @@ body {
 * {
   box-sizing: border-box;
 }
+
+app-root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+app-header {
+  display: block;
+  flex: 0 0 auto;
+}
+
+app-home {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+}
+
+app-footer {
+  display: block;
+  flex: 0 0 auto;
+}
