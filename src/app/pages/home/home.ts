@@ -29,10 +29,30 @@ export class Home {
   
   }
 
+ 
   visitorName = '';
+  visitorEmail = '';
+  visitorUsername = '';
+  coursePrice = 0;
+  discountPercentage = 15;
+
+  showInformation = false;
 
   clearName() {
-  this.visitorName = '';
+    this.visitorName = '';
+    this.visitorEmail = '';
+    this.visitorUsername = '';
+    this.coursePrice = 0;
   }
+
+  toggleInformation() {
+    this.showInformation = !this.showInformation;
+  }
+
+  get discountedPrice(): string {
+    return (this.coursePrice - (this.coursePrice * this.discountPercentage) / 100).toFixed(2);
+  }
+
+
 
 }

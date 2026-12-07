@@ -33,62 +33,93 @@
         </div>
 
         
+        
+        
         <div class="personalize-box">
-          <div class="personalize-header">
-            <h3>Try Angular Features</h3>
-            <p>Practice two-way binding and custom directives.</p>
-          </div>
+
+          <h3>Personal Information</h3>
 
           <div class="personalize-field">
-            <label for="visitorName">Full Name</label>
+            <label>Full Name</label>
             <input
-              id="visitorName"
               type="text"
               class="personalize-input"
+              placeholder="Enter your name"
               [(ngModel)]="visitorName"
               appEnglishOnly
-              placeholder="Enter your full name"
             />
           </div>
 
           <div class="personalize-field">
-            <label for="visitorEmail">Email</label>
+            <label>Email</label>
             <input
-              id="visitorEmail"
-              type="text"
+              type="email"
               class="personalize-input"
-              appEnglishOnly
               placeholder="Enter your email"
+              [(ngModel)]="visitorEmail"
+              appEnglishOnly
             />
           </div>
 
           <div class="personalize-field">
-            <label for="visitorUsername">Username</label>
+            <label>Username</label>
             <input
-              id="visitorUsername"
               type="text"
               class="personalize-input"
-              appEnglishOnly
               placeholder="Enter your username"
+              [(ngModel)]="visitorUsername"
+              appEnglishOnly
             />
           </div>
 
-          <div class="personalize-result">
-            <p>
-              Welcome, {{ visitorName || 'student' }}!
-            </p>
+          <div class="personalize-field">
+            <label>Course Price</label>
+            <input
+              type="number"
+              class="personalize-input"
+              placeholder="Enter course price"
+              [(ngModel)]="coursePrice"
+            />
           </div>
 
-          <button
-            type="button"
-            class="clear-button"
-            (click)="clearName()"
-          >
-            <i class="bi bi-x-circle"></i>
-            Clear
-          </button>
-        </div>
+          <div class="form-buttons">
+            <button
+              type="button"
+              class="show-button"
+              (click)="toggleInformation()"
+            >
+              {{ showInformation ? 'Hide Information' : 'Show Information' }}
+            </button>
 
+            <button
+              type="button"
+              class="clear-button"
+              (click)="clearName()"
+            >
+              Clear
+            </button>
+          </div>
+
+          <div class="information-result" [hidden]="!showInformation">
+
+            <h4>Your Information</h4>
+
+            <p><strong>Name:</strong> {{ visitorName }}</p>
+            <p><strong>Email:</strong> {{ visitorEmail }}</p>
+            <p><strong>Username:</strong> {{ visitorUsername }}</p>
+
+            <hr />
+
+            <p><strong>Original Course Price:</strong> {{ coursePrice }}</p>
+            <p><strong>Discount:</strong> {{discountPercentage}}%</p>
+            <p>
+              <strong>Price After Discount:</strong>
+              {{ discountedPrice }}
+            </p>
+
+          </div>
+
+        </div>
       </div>
 
       <div class="col-lg-5 mt-5 mt-lg-0">
