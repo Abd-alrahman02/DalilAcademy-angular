@@ -62,6 +62,19 @@
           </div>
 
           <div class="personalize-field">
+            <label>Phone Number</label>
+            <input
+              type="text"
+              class="personalize-input"
+              placeholder="Enter your phone number"
+              inputmode="numeric"
+              autocomplete="tel"
+              [(ngModel)]="phoneNumber"
+              appPhoneOnly
+            />
+          </div>
+
+          <div class="personalize-field">
             <label>Username</label>
             <input
               type="text"

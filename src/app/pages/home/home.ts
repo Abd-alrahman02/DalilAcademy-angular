@@ -1,9 +1,10 @@
 import { Component } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { EnglishOnly } from '../../directives/english-only';
+import { PhoneOnly } from '../../directives/phone-only';  
 
 @Component({
-  imports: [FormsModule, EnglishOnly],
+  imports: [FormsModule, EnglishOnly, PhoneOnly],
   selector: 'app-home',
   styleUrl: './home.css',
   templateUrl: './home.html',
@@ -33,6 +34,7 @@ export class Home {
   visitorName = '';
   visitorEmail = '';
   visitorUsername = '';
+  phoneNumber = '';
   coursePrice = 0;
   discountPercentage = 15;
 
@@ -43,6 +45,7 @@ export class Home {
     this.visitorEmail = '';
     this.visitorUsername = '';
     this.coursePrice = 0;
+    this.phoneNumber = '';
   }
 
   toggleInformation() {
